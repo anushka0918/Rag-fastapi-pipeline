@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Storage / generated data
+storage/
+data_raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
